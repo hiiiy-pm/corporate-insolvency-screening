@@ -1,0 +1,104 @@
+{
+  "dates": 21,
+  "warnings": 504,
+  "in_union": 88,
+  "reachable_outsiders": 1488,
+  "reachable_warnings": [
+    {
+      "date": "QA2017",
+      "cell": 2,
+      "grade": 14833,
+      "lead_days": 59,
+      "gap": 4889,
+      "lower_radius": "4889/2"
+    },
+    {
+      "date": "QA2017",
+      "cell": 3,
+      "grade": 10088,
+      "lead_days": 148,
+      "gap": 14338,
+      "lower_radius": "7169"
+    },
+    {
+      "date": "QA2017",
+      "cell": 3,
+      "grade": 10088,
+      "lead_days": 37,
+      "gap": 11870,
+      "lower_radius": "5935"
+    },
+    {
+      "date": "QA2017",
+      "cell": 3,
+      "grade": 10587,
+      "lead_days": 149,
+      "gap": 2948,
+      "lower_radius": "1474"
+    },
+    {
+      "date": "QA2017",
+      "cell": 3,
+      "grade": 11110,
+      "lead_days": 58,
+      "gap": 4326,
+      "lower_radius": "2163"
+    },
+    {
+      "date": "QA2017",
+      "cell": 3,
+      "grade": 11110,
+      "lead_days": 72,
+      "gap": 3908,
+      "lower_radius": "1954"
+    },
+    {
+      "date": "QA2017",
+      "cell": 3,
+      "grade": 12235,
+      "lead_days": 38,
+      "gap": 5936,
+      "lower_radius": "2968"
+    },
+    {
+      "date": "QA2017",
+      "cell": 3,
+      "grade": 12235,
+      "lead_days": 156,
+      "gap": 4190,
+      "lower_radius": "2095"
+    },
+    {
+      "date": "QA2017",
+      "cell": 3,
+      "grade": 12839,
+      "lead_days": 168,
+      "gap": 8566,
+      "lower_radius": "4283"
+    },
+    {
+      "date": "QA2017",
+      "cell": 3,
+      "grade": 12839,
+      "lead_days": 99,
+      "gap": 5002,
+      "lower_radius": "2501"
+    },
+    {
+      "date": "QA2022",
+      "cell": 0,
+      "grade": 319,
+      "lead_days": 108,
+      "gap": 0,
+      "lower_radius": "0"
+    },
+    {
+      "date": "QO2016",
+      "cell": 1,
+      "grade": 7190,
+      "lead_days": 149,
+      "gap": 1204,
+      "lower_radius": "602"
+    }
+  ]
+}

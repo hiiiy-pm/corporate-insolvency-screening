@@ -1,0 +1,76 @@
+{
+  "time": "2026-12-29T02:56:41.053088+00:00",
+  "note": "Local only. No external registration or prospective claim.",
+  "groups": {
+    "Seasoned": {
+      "n": 46231,
+      "k": 4624,
+      "digest": "3c5a0a6d6b7c907b8d2308827d5963e82e62ea13fdb240feef96b3c075dcea07",
+      "train": "d31fcea3ffdf8835a867e93baf89a1d32b0db06ffa6b6ff9cd2d3b835f02822f",
+      "status": 0
+    },
+    "Recent": {
+      "n": 17962,
+      "k": 1797,
+      "digest": "cb51dc7c183d4fc4bebdf692ac016c58f501b8fe167098bb4c5f38a3674b852c",
+      "train": "bc62284d0c312bf91d2f7e8a92c481eac1ca1affa40694e2d34fe14ec2e33b5d",
+      "status": 0
+    },
+    "Legacy": {
+      "n": 22951,
+      "k": 2296,
+      "digest": "99fb345aa300227c87695247eeeb23e121835622111c91a6bebe01e259216fa6",
+      "train": "0949fb1171c7954d68d2f2df16a8436c72c35bedf99001574a264303c1d2a2a8",
+      "status": 0
+    },
+    "Second": {
+      "n": 2378,
+      "k": 238,
+      "digest": "0f9c4d215f5ebef15f19d9c3a20157ae90dc2aa0fbd9e9af7d0a60b74ed159b2",
+      "train": "0522db01fd58b7501f5a779a5a5d96aa972a100e3222a08ed143153974220dbd",
+      "status": 0
+    },
+    "Third": {
+      "n": 280,
+      "k": 28,
+      "digest": "19f177072053fb2d80d088a71e3d9f641388f67ceb8e6664d59d6bd036f1d5c8",
+      "train": "adf0254e2c43ad22f0ef9691d38a0ef3cba086a5d9213ef9917f4e40f7bd299c",
+      "status": 0
+    },
+    "Frequent": {
+      "n": 50,
+      "k": 5,
+      "digest": "3b9615b4dd31fa4bb0755eac5b5efb40023ff6091ea61a295f8af181bc113ebe",
+      "train": "243a497a52ee6541b7e417e9f7824dffa3fec22f4ff6c0131551ec48f50a3bcd",
+      "status": 0
+    }
+  },
+  "files": {
+    "Protocol.md": "134e82ce0a620c9b07adf41760e894053248d52e33913e701ea4adf5d30faff9",
+    "Bench.py": "0f7bd823bba4476c968aa88470e94f9b7a3d19340ee653afbb5a0625070b9bfb",
+    "Screening.py": "2051b7fdb0375fdb4130ea95d787d93f1b07a8ed7f0d586027fea37ad50c8d63",
+    "Prepare.py": "4ef587d0081a6cf643e864a61bfe1e9c6d31ccdfb290436a293e22c8acd1388b",
+    "Index.csv": "c04dee375373ab75307931ddfdcb791b200df7500444010f26817be4d6408028",
+    "Seal.py": "751b7746f4eb45768bb12b25bb74cb0fd2aa482d5b08974ca8216a384f896096",
+    "registry.csv": "26a117cdbfe99745516f69e4556e94bf3c2758c94dcb801a82333658738a334e",
+    "registry.parquet": "bfca016124856b31b42909e23651218c6920ef2f3a1361164197e1eb951f58ac",
+    "run2026_Seasoned_1.json": "9c728b518213bb11a987aee39164f7d7d571ad64963415a7c61d68261c3ba732",
+    "run2026_Seasoned_1.parquet": "da84c90993283a6ac096c4ab57d741bd36c455b0f428129755265f6ff4873745",
+    "futureSeasoned.parquet": "33efb432d03837b7fc2dd8aaa87f8446d049135b41fdd3536485b50807873c5a",
+    "run2026_Recent_1.json": "68280522e9f861e9a521b18d62a7ed3054a8f5b4b07db6461cb6088c4ea21b09",
+    "run2026_Recent_1.parquet": "93f5d134e23f2c97e150d744ae27ab6eaff97a51acaa3fa70f0439638679e402",
+    "futureRecent.parquet": "8be862cf27d7a759cffb2c77352483e72d91c21d28ffe77da4f001c8623fada6",
+    "run2026_Legacy_1.json": "34965cd07c83c6378f49f18d66cfbb5c9ef8ba85768cddece29a493eb7b7e2fc",
+    "run2026_Legacy_1.parquet": "afdde9a472a58a58dd92d8dbcca9bfb6986bd1750b47c247f1bfb85c3b9ef9c1",
+    "futureLegacy.parquet": "f8e039222fa864fb3c1e84c11301a3e97049247d8c81c56011604ea379c96bff",
+    "run2026_Second_1.json": "f4b55ee00fe7a25decf59e9921ab7d34b3749d1554adbd315bad3f6c82913490",
+    "run2026_Second_1.parquet": "18c6ffd74d27ee2da75cd0d56c7c640bfa5157a5a85b48b39ba67521a90bfecf",
+    "futureSecond.parquet": "3be85d14afb11b610b0f17fb53b08c90a3c91e1f75b89b90b88d4bb40421e47f",
+    "run2026_Third_1.json": "63e9a69bbd1e93f36d1c47dd1653136b401e371db8332831d95e008ed0ccc9b2",
+    "run2026_Third_1.parquet": "c7e47d2bb7b04b94b6bf5fcdf1946d98cd791cd1d6ac51a82879e9f7868e813e",
+    "futureThird.parquet": "551db7ce3d5f64393039fb5b0500e6c79f4a567f9b18702ed2f1d3bbd7ba9341",
+    "run2026_Frequent_1.json": "32d74a25d4cb767aafe33e45a8f05102a74738faefca9bc9ed897d0304464e4d",
+    "run2026_Frequent_1.parquet": "f3d07536f44deb423d6f83b5fd0159cf18e9a47476ab82eb00b6617859f0c443",
+    "futureFrequent.parquet": "7df73fac9765fe1517e01d9bb41c900d330ea3aa900da1fc4ca9508ebd7fd376"
+  }
+}

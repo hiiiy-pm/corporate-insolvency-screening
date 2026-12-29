@@ -1,0 +1,8 @@
+policy,against,ins,outs,gain,lost,move_diff
+Floor,FloorClosed,101,101,2,0,0
+OnePass,Closed,325,325,3,2,17
+Reopen,Closed,232,232,3,1,18
+Reopen,Fixed,3920,3920,28,28,7
+Reopen,Minimum,2868,2868,20,21,130
+Reopen,OnePass,180,180,1,0,1
+Reopen,Overlay,3678,3678,23,25,7

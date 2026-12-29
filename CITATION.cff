@@ -1,16 +1,15 @@
 cff-version: 1.2.0
 message: "Please cite this replication package when using its code or data."
 type: software
-title: "Replication code and data for Exception budgets and reassignment in fixed-capacity corporate insolvency screening"
+title: "Replication code and data for Exception budgets and timely reassignment in corporate insolvency screening"
 authors:
   - family-names: Huang
     given-names: Yongye
+  - family-names: Fan
+    given-names: Xiaoyi
   - family-names: Wang
     given-names: Zhining
-version: "1.0.0"
-date-released: 2026-12-29
-repository-code: "https://github.com/hiiiy-pm/corporate-insolvency-screening"
-url: "https://github.com/hiiiy-pm/corporate-insolvency-screening"
+version: "2.0.0"
 abstract: "Python implementation, grouped evidence and computational certificates for studying exception budgets, reassignment and early warnings in fixed-capacity corporate insolvency screening."
 keywords:
   - corporate insolvency
