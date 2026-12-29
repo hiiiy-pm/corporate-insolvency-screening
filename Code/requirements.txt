@@ -1,0 +1,9 @@
+# Python 3.10 or later. Reference versions after each requirement used Python 3.12.10.
+# The tables-only mode uses the Python standard library.
+numpy>=1.26  # 2.5.5
+pandas>=2.2  # 2.2.3
+scipy>=1.11  # 1.18.1
+networkx>=3.2  # 3.7
+scikit-learn>=1.5  # 1.5.2
+threadpoolctl>=3.2  # 3.8.0
+matplotlib>=3.8  # 3.11.2
