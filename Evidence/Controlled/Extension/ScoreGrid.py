@@ -11,7 +11,7 @@ check=json.loads((z/'SealMonth.json').read_bytes())
 assert len(check['files'])==61
 for key,h in check['files'].items():assert digest(z/key)==h
 late=set().union(*[set(pd.read_parquet(w/f'run2026_{grp}_1.parquet',columns=[]).index)for grp in groups])
-monthroot=Path(os.getenv('R2_LOCKS',w/'rev/trial3/panels_month'))
+monthroot=Path(os.environ['R2_LOCKS'])
 monthly=set().union(*[set(pd.read_parquet(p,columns=[]).index)for p in monthroot.glob('P*.parquet')])
 assert len(monthly)==22865 and len(late)==89852
 fn=shards('court')+[str(w/'court.parquet')]

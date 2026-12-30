@@ -330,7 +330,7 @@ def shifted():
         assert Q(row['ratio'])==Q(worst,2)
         assert int(row['checked_replies'])==(m-2)*(2*m+1)
     assert not old and not new and checked==64120
-    print('Old diagnostic, shifted maximum-score replies, labels, protected vectors and depth passed.')
+    print('Baseline diagnostic, shifted maximum-score replies, labels, protected vectors and depth passed.')
     print('31 scales, 668 thresholds and',checked,'point replies.')
 
 

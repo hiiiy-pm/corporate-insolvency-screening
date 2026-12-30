@@ -1,3 +1,2 @@
-# Preserve the exact bytes covered by the replication checksums on every platform.
 * -text
 *.xlsx binary

@@ -336,7 +336,6 @@ def windows():
                     positions[width,position].append(row)
                     strata[width,position,pop,seed].append(row)
                     rows.append(row)
-        print(width,cache.cache_info(),flush=True)
         for (w,p),g in positions.items():
             if w==width:
                 report = summary(g)

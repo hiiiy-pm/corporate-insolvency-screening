@@ -265,7 +265,7 @@ def main():
             print(z['design'],actual)
     assert not totals
     print('Grade checks, support recovery and all four reserve tables passed.')
-    print('Windows without old support:',simple)
+    print('Windows without an initial support point:',simple)
     print('Rational witnesses for all reported examples and all eight six-list windows:',extreme)
 
 

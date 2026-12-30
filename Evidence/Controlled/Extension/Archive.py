@@ -49,7 +49,7 @@ for key,p in P.items():
 print('Lock, monthly masked outcomes against raw dates and disjointness',len(check['files']),q,exposed,flush=True)
 rows=[];deltas=np.arange(0,121)
 total=np.zeros((7,len(deltas)),int)
-for j,h in enumerate(heads.itertuples()):
+for h in heads.itertuples():
  k=h.Date
  idf=pd.read_parquet(path('inputs',k),columns=['sid','cell'])
  y=pd.read_parquet(path('event',k),columns=['sid','lead','stamp']).set_index('sid').loc[idf.sid]
@@ -69,7 +69,6 @@ for j,h in enumerate(heads.itertuples()):
  total[0]+=rv[deltas];total[1]+=cv[deltas];total[2]+=rv[deltas+int(change)];total[3]+=cnt(M)[deltas]
  total[4]+=joint[deltas]+cnt(R&~C)[deltas+1];total[5]+=rv[deltas+1];total[6]+=(rv[deltas]-rv[deltas+1])*change
  rows.append(dict(key=k,nseat=int(R.sum()),diff=int((R&~C).sum()),flag=int(change),gain=int(rv[30]-cv[30]),loss31=int((rv[30]-rv[31])*change),shared31=int((joint[30]-joint[31])*change)))
- if j%45==0:print(j,flush=True)
 pd.DataFrame(rows).to_csv(g/'history_checks.csv',index=False)
 out=pd.DataFrame(total.T,columns=['Reopen','Closed','batch_plus1','Minimum','admit_plus1','all_plus1','lossday'])
 out.index.name='deadline'

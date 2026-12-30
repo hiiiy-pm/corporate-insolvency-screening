@@ -20,7 +20,6 @@ clause="corp and sid>0 and judge>? and judge<=? and judge<=pub and pub<=? and na
 jud=d.execute('select sid::bigint sid,min(judge::date) j from read_parquet(?,union_by_name=true) where '+clause+' group by sid',[files,t,end,pu,*code]).df()
 other=pd.concat([d.execute("select sid::bigint sid,judge::date j from read_parquet(?) where "+clause,[fi,t,end,pu,*code]).df() for fi in files])
 alt=other.groupby('sid').j.min();base=jud.set_index('sid').j
-print(len(base),len(alt),len(base.index.difference(alt.index)),len(alt.index.difference(base.index)),(base!=alt.reindex(base.index)).sum())
 assert np.array_equal(base.sort_index().to_numpy('datetime64[D]'),alt.sort_index().to_numpy('datetime64[D]')) and base.index.sort_values().equals(alt.index.sort_values())
 def members(files):return set().union(*(set(pd.read_parquet(p,columns=[]).index)for p in files))
 late=[members(fs)for fs in [w.glob('run2026_*_1.parquet'),(w/'r3/work/panels_month').glob('P*.parquet'),(w/'r3/field/panels_month').glob('PO*.parquet')]]
