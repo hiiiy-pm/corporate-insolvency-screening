@@ -2,6 +2,8 @@
 Only grouped exposures are required. Synthetic applications are exchangeable rows.
 Case records are generated in memory and discarded. No calibration to the sign of an outcome."""
 from Dual import *
+sys.path.insert(0,str(root.parent/"Decision"))
+from Intervals import inspect as inspect_pairs
 from scipy.special import expit
 def compress(y,z):
  return y.mean(axis=1,keepdims=True)+0*z
@@ -16,7 +18,7 @@ def make_bounds(w,r,group):
  return (v*w).sum(axis=1),low,high
 def main():
  D=2000;seed=4282026;rand=np.random.default_rng(seed)
- out=[];audit=[];bb=[];diagnostic=[];checks=[]
+ finite=[];out=[];audit=[];bb=[];diagnostic=[];checks=[]
  for label in ['French','Diffuse','Clustered']:
   for dependence in [-1,0,1]:
    N=int(n)
@@ -72,6 +74,7 @@ def main():
    ties=rng2.random((D,N))
    for technique,key in [('Exposure',x+y),('Size',q),('Uniform',0*q)]:
     order=np.argsort(-(key+ties*.1),axis=1)
+    finite.extend(inspect_pairs(x,y,r,c,truth,b,order,label,dependence,technique))
     def pick(a):return np.take_along_axis(a,order,axis=1).cumsum(axis=1)
     ca=pick(x);cb=pick(y);exact=pick(r*x-c*y)
     for k in [3,7,14,28]:
@@ -83,6 +86,7 @@ def main():
     for order in [0,1]:
      for delta in ([0,.17,.7] if order else [-.25,.17,.7]):
       checks.append(lpcheck(x[i],y[i],b[i],delta,order))
+ pd.DataFrame(finite).to_csv(root.parent/'Decision'/'Finite.csv',index=False)
  save(audit,'AuditOrder.csv');print(pd.DataFrame(audit).groupby(['order','k']).agg({'decisive':'sum','width':'mean'}));save(out,'Deleted.csv');save(bb,'Partial.csv');save(diagnostic,'Design.csv')
  assert max(checks)<1e-8
  print('synthetic LP endpoints',len(checks)*2,max(checks))

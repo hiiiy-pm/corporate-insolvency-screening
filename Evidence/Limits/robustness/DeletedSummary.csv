@@ -1,0 +1,11 @@
+pop,model,rate,n,X,A,P2,flips,gained,lost,miss_A,miss_P2,checks,repairs
+history,delete,1,1048,703,702,703,45,39,6,1,0,11,0
+history,delete,2,1048,889,882,889,47,35,12,7,0,6,0
+history,delete,3,1048,973,972,973,21,18,3,1,0,1,0
+history,delete,4,1048,1000,997,1000,6,6,0,3,0,0,0
+history,delete,5,1048,1006,1006,1006,6,6,0,0,0,0,0
+vintage,delete,1,84,48,48,48,0,0,0,0,0,6,0
+vintage,delete,2,84,48,48,48,0,0,0,0,0,6,0
+vintage,delete,3,84,54,54,54,0,0,0,0,0,0,0
+vintage,delete,4,84,54,54,54,0,0,0,0,0,0,0
+vintage,delete,5,84,54,54,54,0,0,0,0,0,0,0

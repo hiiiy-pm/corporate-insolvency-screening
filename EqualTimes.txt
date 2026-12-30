@@ -1,0 +1,498 @@
+{
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "system": "Windows-11-10.0.26100-SP0",
+  "processor": "Intel64 Family 6 Model 191 Stepping 2, GenuineIntel",
+  "gc_enabled": true,
+  "prior": {
+    "full": "First",
+    "quarter": "First",
+    "ends": "Left"
+  },
+  "protocol": "Wall clock, one untimed warm-up per variant. Reading, fitting and allocation tracing excluded. One prepared start at a time. No stored intervals. Timings include reply simulation without remote latency or individual list generation. Peak traced Python allocation measured separately after loading inputs. Signed equal-delay roots below zero indicate no nonnegative crossing.",
+  "original": {
+    "workload": "original",
+    "starts": 644,
+    "active": 408,
+    "sequences": [
+      [
+        "First_D",
+        "First_V",
+        "Hull_V",
+        "Left_D",
+        "Hull_D",
+        "Left_V"
+      ],
+      [
+        "First_V",
+        "Left_D",
+        "First_D",
+        "Left_V",
+        "Hull_V",
+        "Hull_D"
+      ],
+      [
+        "Left_D",
+        "Left_V",
+        "First_V",
+        "Hull_D",
+        "First_D",
+        "Hull_V"
+      ],
+      [
+        "Left_V",
+        "Hull_D",
+        "Left_D",
+        "Hull_V",
+        "First_V",
+        "First_D"
+      ],
+      [
+        "Hull_D",
+        "Hull_V",
+        "Left_V",
+        "First_D",
+        "Left_D",
+        "First_V"
+      ],
+      [
+        "Hull_V",
+        "First_D",
+        "Hull_D",
+        "First_V",
+        "Left_V",
+        "Left_D"
+      ],
+      [
+        "Left_V",
+        "Hull_D",
+        "Left_D",
+        "Hull_V",
+        "First_V",
+        "First_D"
+      ],
+      [
+        "Hull_D",
+        "Hull_V",
+        "Left_V",
+        "First_D",
+        "Left_D",
+        "First_V"
+      ],
+      [
+        "Hull_V",
+        "First_D",
+        "Hull_D",
+        "First_V",
+        "Left_V",
+        "Left_D"
+      ],
+      [
+        "First_D",
+        "First_V",
+        "Hull_V",
+        "Left_D",
+        "Hull_D",
+        "Left_V"
+      ],
+      [
+        "First_V",
+        "Left_D",
+        "First_D",
+        "Left_V",
+        "Hull_V",
+        "Hull_D"
+      ],
+      [
+        "Left_D",
+        "Left_V",
+        "First_V",
+        "Hull_D",
+        "First_D",
+        "Hull_V"
+      ]
+    ],
+    "clocks": {
+      "First_D": {
+        "raw_ms": [
+          41.6299,
+          43.1679,
+          42.28,
+          44.6128,
+          41.7238,
+          41.2573,
+          42.3055,
+          40.8052,
+          43.5969,
+          42.6347,
+          41.3879,
+          43.3745
+        ],
+        "median_ms": 42.29275,
+        "min_ms": 40.8052,
+        "max_ms": 44.6128,
+        "points": 1734,
+        "prices": 1017
+      },
+      "First_V": {
+        "raw_ms": [
+          46.9299,
+          47.4163,
+          46.5052,
+          47.7156,
+          46.5147,
+          46.8899,
+          46.5055,
+          47.4957,
+          46.3779,
+          49.0789,
+          48.0319,
+          48.1208
+        ],
+        "median_ms": 47.173100000000005,
+        "min_ms": 46.3779,
+        "max_ms": 49.0789,
+        "points": 1734,
+        "prices": 1017
+      },
+      "Left_D": {
+        "raw_ms": [
+          41.6649,
+          43.0573,
+          45.8866,
+          42.1973,
+          41.8595,
+          42.2203,
+          41.9117,
+          43.4163,
+          44.6989,
+          45.1582,
+          42.2547,
+          41.1399
+        ],
+        "median_ms": 42.2375,
+        "min_ms": 41.1399,
+        "max_ms": 45.8866,
+        "points": 1730,
+        "prices": 996
+      },
+      "Left_V": {
+        "raw_ms": [
+          45.8885,
+          45.4302,
+          46.9252,
+          47.2908,
+          46.063,
+          45.8824,
+          45.6644,
+          44.8872,
+          46.4287,
+          47.7038,
+          45.2393,
+          44.3413
+        ],
+        "median_ms": 45.88545,
+        "min_ms": 44.3413,
+        "max_ms": 47.7038,
+        "points": 1730,
+        "prices": 996
+      },
+      "Hull_D": {
+        "raw_ms": [
+          68.7795,
+          66.7303,
+          67.2028,
+          68.6131,
+          69.7599,
+          68.8037,
+          66.0062,
+          66.5849,
+          65.1404,
+          69.4206,
+          65.9068,
+          69.6221
+        ],
+        "median_ms": 67.90795,
+        "min_ms": 65.1404,
+        "max_ms": 69.7599,
+        "points": 1730,
+        "prices": 992
+      },
+      "Hull_V": {
+        "raw_ms": [
+          43.8939,
+          45.3513,
+          44.8044,
+          45.6862,
+          45.5644,
+          44.7453,
+          45.9738,
+          43.9323,
+          44.6427,
+          49.6379,
+          46.6745,
+          45.042
+        ],
+        "median_ms": 45.196650000000005,
+        "min_ms": 43.8939,
+        "max_ms": 49.6379,
+        "points": 1730,
+        "prices": 992
+      }
+    },
+    "relative_to_Hull_V": {
+      "First_D": {
+        "fixed_ms": -2.9039000000000073,
+        "point_delta": 4,
+        "price_delta": 25,
+        "wins_by_round": 12,
+        "equal_delay_crossing_ms": 0.10013448275862094
+      },
+      "First_V": {
+        "fixed_ms": 1.9764499999999998,
+        "point_delta": 4,
+        "price_delta": 25,
+        "wins_by_round": 1,
+        "equal_delay_crossing_ms": -0.06815344827586206
+      },
+      "Left_D": {
+        "fixed_ms": -2.959150000000008,
+        "point_delta": 0,
+        "price_delta": 4,
+        "wins_by_round": 10,
+        "equal_delay_crossing_ms": 0.739787500000002
+      },
+      "Left_V": {
+        "fixed_ms": 0.6887999999999934,
+        "point_delta": 0,
+        "price_delta": 4,
+        "wins_by_round": 4,
+        "equal_delay_crossing_ms": -0.17219999999999835
+      },
+      "Hull_D": {
+        "fixed_ms": 22.711299999999994,
+        "point_delta": 0,
+        "price_delta": 0,
+        "wins_by_round": 0,
+        "equal_delay_crossing_ms": null
+      },
+      "Hull_V": {
+        "fixed_ms": 0.0,
+        "point_delta": 0,
+        "price_delta": 0,
+        "wins_by_round": 0,
+        "equal_delay_crossing_ms": null
+      }
+    },
+    "memory_starts": 644,
+    "memory": {
+      "First_D": {
+        "peak_bytes": 20504,
+        "points": 1734,
+        "prices": 1017
+      },
+      "First_V": {
+        "peak_bytes": 29108,
+        "points": 1734,
+        "prices": 1017
+      },
+      "Left_D": {
+        "peak_bytes": 20536,
+        "points": 1730,
+        "prices": 996
+      },
+      "Left_V": {
+        "peak_bytes": 28696,
+        "points": 1730,
+        "prices": 996
+      },
+      "Hull_D": {
+        "peak_bytes": 31624,
+        "points": 1730,
+        "prices": 992
+      },
+      "Hull_V": {
+        "peak_bytes": 31576,
+        "points": 1730,
+        "prices": 992
+      }
+    }
+  },
+  "test": {
+    "workload": "test",
+    "starts": 1344,
+    "active": 832,
+    "sequences": [
+      [
+        "Mix_D",
+        "Mix_V",
+        "Hull_V",
+        "Hull_D"
+      ],
+      [
+        "Mix_V",
+        "Hull_D",
+        "Mix_D",
+        "Hull_V"
+      ],
+      [
+        "Hull_D",
+        "Hull_V",
+        "Mix_V",
+        "Mix_D"
+      ],
+      [
+        "Hull_V",
+        "Mix_D",
+        "Hull_D",
+        "Mix_V"
+      ],
+      [
+        "Hull_D",
+        "Hull_V",
+        "Mix_V",
+        "Mix_D"
+      ],
+      [
+        "Hull_V",
+        "Mix_D",
+        "Hull_D",
+        "Mix_V"
+      ],
+      [
+        "Mix_D",
+        "Mix_V",
+        "Hull_V",
+        "Hull_D"
+      ],
+      [
+        "Mix_V",
+        "Hull_D",
+        "Mix_D",
+        "Hull_V"
+      ]
+    ],
+    "clocks": {
+      "Mix_D": {
+        "raw_ms": [
+          3443.7684,
+          3606.7159,
+          3566.6424,
+          3692.7158,
+          3491.295,
+          3653.011,
+          3398.9138,
+          3494.4146
+        ],
+        "median_ms": 3530.5285000000003,
+        "min_ms": 3398.9138,
+        "max_ms": 3692.7158,
+        "points": 18887,
+        "prices": 5384
+      },
+      "Mix_V": {
+        "raw_ms": [
+          1425.3876,
+          1395.9997,
+          1388.0958,
+          1482.9226,
+          1418.0312,
+          1630.3603,
+          1440.3078,
+          1459.8102
+        ],
+        "median_ms": 1432.8477,
+        "min_ms": 1388.0958,
+        "max_ms": 1630.3603,
+        "points": 18887,
+        "prices": 5384
+      },
+      "Hull_D": {
+        "raw_ms": [
+          5548.0829,
+          5587.684,
+          5610.2451,
+          5704.0527,
+          5473.8028,
+          5646.908,
+          5556.3024,
+          5411.6853
+        ],
+        "median_ms": 5571.9932,
+        "min_ms": 5411.6853,
+        "max_ms": 5704.0527,
+        "points": 18868,
+        "prices": 5443
+      },
+      "Hull_V": {
+        "raw_ms": [
+          1591.2578,
+          1594.5535,
+          1638.5683,
+          1863.5043,
+          1756.2813,
+          1680.3595,
+          1592.1767,
+          1639.5016
+        ],
+        "median_ms": 1639.03495,
+        "min_ms": 1591.2578,
+        "max_ms": 1863.5043,
+        "points": 18868,
+        "prices": 5443
+      }
+    },
+    "relative_to_Hull_V": {
+      "Mix_D": {
+        "fixed_ms": 1891.4935500000004,
+        "point_delta": 19,
+        "price_delta": -59,
+        "wins_by_round": 0,
+        "equal_delay_crossing_ms": 47.28733875000001
+      },
+      "Mix_V": {
+        "fixed_ms": -206.18724999999995,
+        "point_delta": 19,
+        "price_delta": -59,
+        "wins_by_round": 8,
+        "equal_delay_crossing_ms": -5.1546812499999985
+      },
+      "Hull_D": {
+        "fixed_ms": 3932.9582499999997,
+        "point_delta": 0,
+        "price_delta": 0,
+        "wins_by_round": 0,
+        "equal_delay_crossing_ms": null
+      },
+      "Hull_V": {
+        "fixed_ms": 0.0,
+        "point_delta": 0,
+        "price_delta": 0,
+        "wins_by_round": 0,
+        "equal_delay_crossing_ms": null
+      }
+    },
+    "memory_starts": 3,
+    "memory": {
+      "Mix_D": {
+        "peak_bytes": 57196,
+        "points": 251,
+        "prices": 62
+      },
+      "Mix_V": {
+        "peak_bytes": 70956,
+        "points": 251,
+        "prices": 62
+      },
+      "Hull_D": {
+        "peak_bytes": 65904,
+        "points": 251,
+        "prices": 63
+      },
+      "Hull_V": {
+        "peak_bytes": 65824,
+        "points": 251,
+        "prices": 63
+      }
+    }
+  }
+}

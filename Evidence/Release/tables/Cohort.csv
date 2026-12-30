@@ -1,0 +1,17 @@
+﻿cohort,screens,keep,exact,amended,gap,moves,warning_change,remaining_gap_if_omitted
+Archive,11,1120,139,143,4,13,1,4
+Arrival,2,25,4,4,0,0,0,8
+Capped,1,14,2,2,0,0,0,8
+First,2,122,22,22,0,0,0,8
+Frequent,21,6,6,6,0,0,0,8
+H,1,101,11,11,0,0,0,8
+Known,9,1587,86,88,2,29,0,6
+Late,14,76,9,10,1,2,0,7
+Legacy,21,0,0,0,0,0,0,8
+Recent,21,111,26,26,0,-1,0,8
+Repeat,4,349,48,49,1,-2,0,7
+Reused,3,26,6,6,0,0,0,8
+Seasoned,21,1089,70,70,0,0,0,8
+Second,21,42,11,11,0,0,0,8
+Third,21,2,2,2,0,0,0,8
+Trade,11,183,19,19,0,0,0,8

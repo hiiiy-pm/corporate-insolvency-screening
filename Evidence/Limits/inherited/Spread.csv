@@ -1,0 +1,5 @@
+kind,k,runs,scores_min,scores_median,scores_max,hit_min,hit_median,hit_max,proved_min,proved_median,proved_max,regret_min,regret_median,regret_max,b_hit_min,b_hit_median,b_hit_max,b_proved_min,b_proved_median,b_proved_max,prior_nodes_min,prior_nodes_median,prior_nodes_max
+omit,41,41,68,69,82,238,242,242,218,223,223,1,1,5,389,393,393,360,373,373,7465,7677,7697
+sample,11,32,134,221.0,498,213,231.5,242,166,191.0,201,1,14.5,72,326,379.5,393,230,286.5,332,1487,2090.0,2611
+sample,21,32,95,117.5,231,228,238.0,242,195,206.0,218,1,5.0,28,366,389.0,393,299,341.5,364,3051,3939.0,4641
+sample,32,32,73,88.5,131,233,240.0,242,208,216.0,223,1,3.0,14,380,391.0,393,326,360.5,373,5126,5946.0,6418

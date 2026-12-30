@@ -1,0 +1,9 @@
+pop,quantile,fit_x,fit_a,warning_x,warning_a,change
+history,50,106,106,2721,2721,0
+history,75,138,137,2759,2756,3
+history,90,148,148,2767,2766,1
+history,95,154,153,2774,2773,1
+vintage,50,8,8,18,18,0
+vintage,75,8,8,18,18,0
+vintage,90,8,8,18,18,0
+vintage,95,9,9,19,19,0

@@ -1,0 +1,12 @@
+{
+  "cpu": "Intel64 Family 6 Model 191 Stepping 2, GenuineIntel",
+  "system": "Windows-11-10.0.26100-SP0",
+  "python": "3.12.10",
+  "scipy": "1.18.1",
+  "ortools": "9.15.6755",
+  "numpy": "2.5.5",
+  "order_seed": 784,
+  "threads": 1,
+  "seconds_limit": 2,
+  "repetitions": 3
+}

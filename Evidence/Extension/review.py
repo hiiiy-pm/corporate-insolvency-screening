@@ -48,7 +48,6 @@ assert (ma.query("policy=='Closed'").groupby('month').hits.sum()==monthlevel.hit
 pairs=read('MonthlyPairs').query("policy=='Reopen' and against=='Closed'")
 assert not pairs[['gain','lost','new_any','drop_any']].to_numpy().any()
 monthlevel['swaps']=pairs.groupby('month').ins.sum()
-# Reopen entrant counts verified separately with the paired masks.
 assert monthlevel.swaps.tolist()==[1,1,0]
 monthlevel.to_csv(g/'monthly.csv')
 print('uniform random within strata',mass@np.arange(len(mass)),sum(mass[:2]))
@@ -76,7 +75,7 @@ vis=pd.read_csv(v/'VisibilityScores.csv').query('day==60')
 print('visibility',vis.groupby('model').agg({'n':'sum','observed':'sum','forecast':'sum','absolute':'mean','sse':'sum'}))
 wf=pd.read_csv(v/'BPI2012/WorkflowForecasts.csv')
 print('brier',wf.query('lag==2').assign(err=(wf.high-wf.prob)**2).groupby('model').agg({'err':'mean','high':'sum','n':'size'}))
-# Characteristic function on roots of unity, independent of the sparse recurrence in R2.
+# Roots of unity provide an independent check of the sparse recurrence.
 N=2048;domain=np.rint(np.fft.fftfreq(N)*N).astype(int);z=np.exp(2j*np.pi*np.arange(N)/N)
 @lru_cache(None)
 def tail(pol,h):return vals(pol,'d'+str(h))

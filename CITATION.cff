@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "Please cite this replication package when using its code or data."
 type: software
-title: "Replication code and data for Exception budgets and timely reassignment in corporate insolvency screening"
+title: "Replication code and data for When do price-supported assignments suffice for timely corporate insolvency screening?"
 authors:
   - family-names: Huang
     given-names: Yongye
@@ -9,8 +9,8 @@ authors:
     given-names: Xiaoyi
   - family-names: Wang
     given-names: Zhining
-version: "2.0.0"
-abstract: "Python implementation, grouped evidence and computational certificates for studying exception budgets, reassignment and early warnings in fixed-capacity corporate insolvency screening."
+repository-code: "https://github.com/hiiiy-pm/corporate-insolvency-screening"
+abstract: "Sharp reserve guarantees, stopping rules for two assignments, minimum witnesses, minimum-cost shared evidence, exact interval reductions and seven constructed populations for testing disclosure rules in corporate insolvency screening."
 keywords:
   - corporate insolvency
   - combinatorial optimization

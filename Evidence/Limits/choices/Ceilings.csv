@@ -1,0 +1,17 @@
+pop,lambda_pence,rule,ceilings,infeasible,gaps,max_pence,total_pence
+history,0,menu,57421,8,1219,5210,596160
+history,0,low,57421,0,1220,5210,597620
+history,0,high,57421,0,24,70,810
+history,0,both,57421,0,24,70,810
+history,1000,menu,57421,8,4503,1680,3747050
+history,1000,low,57421,0,17,1360,3380
+history,1000,high,57421,0,4487,1650,3743670
+history,1000,both,57421,0,0,0,0
+vintage,0,menu,1583,0,161,2510,87730
+vintage,0,low,1583,0,161,2510,87730
+vintage,0,high,1583,0,10,110,630
+vintage,0,both,1583,0,10,110,630
+vintage,1000,menu,1583,0,2,220,250
+vintage,1000,low,1583,0,2,220,250
+vintage,1000,high,1583,0,0,0,0
+vintage,1000,both,1583,0,0,0,0

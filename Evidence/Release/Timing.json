@@ -1,0 +1,10 @@
+{
+  "architecture": "Intel64 Family 6 Model 191 Stepping 2, GenuineIntel",
+  "platform": "Windows-11-10.0.26100-SP0",
+  "python": "3.12.10",
+  "numpy": "2.5.5",
+  "ortools": "9.15.6755",
+  "seed": 5068,
+  "trials": 3,
+  "threads": 1
+}

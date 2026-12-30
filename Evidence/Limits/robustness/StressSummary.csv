@@ -1,0 +1,13 @@
+pop,model,rate,n,X,A,P2,flips,gained,lost,miss_A,miss_P2,checks,repairs
+history,delete,,3445,1095,1048,1092,284,187,97,47,3,229,3
+history,grade,,623,188,180,188,0,0,0,8,0,32,0
+history,joint30,,625,189,180,189,113,50,63,9,0,0,0
+history,offset,,625,192,180,191,50,33,17,12,1,62,1
+history,proxy30,,631,190,180,190,110,44,66,10,0,10,0
+history,slope,,631,190,180,190,110,44,66,10,0,10,0
+vintage,delete,,246,96,84,96,0,0,0,12,0,120,0
+vintage,grade,,39,14,14,14,0,0,0,0,0,0,0
+vintage,joint30,,47,15,14,15,8,8,0,1,0,0,0
+vintage,offset,,41,16,14,16,0,0,0,2,0,20,0
+vintage,proxy30,,44,14,14,14,7,7,0,0,0,0,0
+vintage,slope,,44,14,14,14,7,7,0,0,0,0,0

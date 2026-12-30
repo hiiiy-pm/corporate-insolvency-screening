@@ -1,4 +1,4 @@
-"""Rebuild the 27 publication figures in the adjacent Source directory."""
+"""Rebuild the 59 publication figures in the adjacent Source directory."""
 from pathlib import Path
 import sys,subprocess
 p=Path(__file__).resolve().parent
@@ -20,4 +20,12 @@ for idx in [*names,'S1','S2','S4','S5','S6','S7']:
  getattr(f,'figure_'+str(idx))()
  if idx in names:(out/f'Figure_{idx}.pdf').replace(out/f'Figure_{names[idx]}.pdf')
 subprocess.run([sys.executable,'-B',str(p/'Extension/Additional.py')],check=True)
-subprocess.run([sys.executable,'-B',str(p/'Bilateral/Plots.py'),'--stage'],check=True)
+subprocess.run([sys.executable,'-B',str(p/'Bilateral/Plots.py')],check=True)
+subprocess.run([sys.executable,'-B',str(p/'Decision/Display.py')],check=True)
+
+subprocess.run([sys.executable,'-B',str(p/'Comparisons/Figures.py')],check=True)
+subprocess.run([sys.executable,'-B',str(p/'Release/Plots.py')],check=True)
+
+subprocess.run([sys.executable,'-B',str(p/'Limits/Pair.py')],check=True)
+
+subprocess.run([sys.executable,'-B',str(p/'Limits/EvidencePlots.py')],check=True)

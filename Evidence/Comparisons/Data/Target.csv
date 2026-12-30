@@ -1,0 +1,9 @@
+pop,target,n,binding,keep,price,amended,exact,price_gap,amended_gap,price_affected,amended_affected,max_gap
+history,25,184,0,0,0,0,0,0,0,0,0,0
+history,50,184,69,16458,4929,4860,4827,102,33,25,17,7
+history,75,184,69,34112,21044,20949,20912,132,37,28,21,5
+history,100,184,54,45527,45527,45527,45527,0,0,0,0,0
+vintage,25,14,0,0,0,0,0,0,0,0,0,0
+vintage,50,14,7,1467,320,320,320,0,0,0,0,0
+vintage,75,14,5,1484,401,400,400,1,0,1,0,0
+vintage,100,14,1,5,5,5,5,0,0,0,0,0

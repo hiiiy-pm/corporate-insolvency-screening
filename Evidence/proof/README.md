@@ -6,7 +6,7 @@ The highest coverage among optimal lists stays at **88** for any allowed radius 
 
 ## Run from this directory
 
-Python 3.10 or later suffices. Leave assertions enabled. Each script accepts a path to `Research_Data.json` as its first argument. The default path points to the bundled original release in `Original/Data`.
+Python 3.10 or later suffices. Leave assertions enabled. Each script accepts a path to `Research_Data.json` as its first argument. The default path points to the grouped baseline data in `Original/Data`.
 
 ```powershell
 python dates.py

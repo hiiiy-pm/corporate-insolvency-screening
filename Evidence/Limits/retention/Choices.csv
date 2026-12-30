@@ -1,0 +1,16 @@
+pattern,early,first,left,hull,mix,trained
+full,890,3581,3581,3581,first,first
+ends,890,25130,25073,25066,left,hull
+h2,890,14313,14660,14374,first,first
+h3,890,18022,18437,18101,first,first
+h4,890,19928,20266,19914,first,hull
+h5,890,20909,21278,20954,first,first
+h8,890,22743,22948,22723,first,hull
+h16,890,24103,24189,23987,first,hull
+shift-2,890,19886,20200,19789,first,hull
+shift-1,890,19904,20200,19880,first,hull
+shift+1,890,19830,20180,19842,first,first
+shift+2,890,20008,20364,19978,first,hull
+full_paired,890,0,0,0,first,first
+quarter_paired,890,19397,19374,19352,first,hull
+quarter_propagated,890,19394,19371,19349,first,hull

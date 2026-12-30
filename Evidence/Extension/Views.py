@@ -1,4 +1,4 @@
-"""Manuscript panels assembled from grouped inputs. PDF text and marks remain vector objects."""
+"""Vector figures from grouped inputs."""
 from Plates import *
 import json,sys
 from fractions import Fraction
@@ -10,7 +10,6 @@ def top(f,s0,s1):
  tx(f,.012,.945,s0,11.8,ink,'bold');tx(f,.012,.858,s1,9.55,muted)
 def hline(f,y):
  f.add_artist(Line2D([.015,.98],[y,y],transform=f.transFigure,c=line,lw=.75))
-# Figure 4. A shared lead axis above, a connected lower-bound ladder below.
 f=frame(4.04);label(f,.013,.94,'a','Archive   /   Which rulings enter or leave the list?')
 tx(f,.013,.853,'Reopen compared with Minimum. The shaded interval is too short for a timely warning.',9.4,muted)
 a=axes(f,[.164,.563,.808,.225],(0,185),(-.67,1.68))
@@ -33,8 +32,7 @@ for j,(name,n0)in enumerate(zip(['Observed','Lower estimate','Both estimates','N
  tx(a,30,yy,n0,10.05,ink,'bold','right')
  for k in range(4):dot(a,35+3.05*k,yy,green if k<n0-88 else 'white','s',45,green if k<n0-88 else '#BDCAD2')
  tx(a,50,yy,['All 30 rules cover the same 88 rulings','Respect the lower estimate when ranking','Require both estimates to support priority','Keep only quotas and the score target'][j],9.25,muted)
-save(f,'4')
-# Figure 5. Aligned numeric tracks show coincident values exactly.
+save(f,'F1')
 rad=json.loads((e/'proof/witness.json').read_text(encoding='utf-8-sig'))
 vv=dat('CommonPrice').query('Q>0').sort_values('Q')
 z0=np.array([[(k.Best-k.With)for k in vv.itertuples()]]+[[float(Fraction(it['radius']))for it in item['by_q']]for item in rad[::-1]])
@@ -54,8 +52,7 @@ for j,(tit,co,mark)in enumerate(zip(['Focal firm only','Outsiders','All firms'],
   dot(a,b+12.4*val/z0[j].max(),yy,co,mark,28)
   tx(a,b+23,yy,(f'{val:,.2f}'.rstrip('0').rstrip('.')),9.6,ink,'bold' if win else 'normal','right')
 tx(f,.5,.046,'Maximum change per affected firm, in millionths of a projected warning',9.35,muted,ha='center')
-save(f,'5')
-# Figure 6. Past screen forecast verification, then a fresh year transport check.
+save(f,'F2')
 f=frame(4.02);label(f,.012,.936,'a','How many judgments are visible by day 60?')
 g1=pd.read_csv(v/'VisibilityScores.csv').query('day==60 and model=="Distribution"')
 a=axes(f,[.202,.555,.48,.272],(37,86),(-.5,3.5))
@@ -79,8 +76,7 @@ for j,k in enumerate([7,14,30]):
   win=err[key]==err.min()
   if win:f.add_artist(Rectangle((xx-.067,yy-.034),.134,.068,transform=f.transFigure,fc=mint,ec='none',zorder=0))
   tx(f,xx,yy,f'{err[key]:.5f}',9.7,teal if win else ink,'bold' if win else 'normal','center')
-save(f,'6')
-# Figure 7. Match all groups, not just sorted averages.
+save(f,'G1')
 base=pd.read_csv(v/'Benchmarks.csv')
 repeat=pd.read_csv(g/'Pipeline.csv')
 tt=base.merge(repeat,on=['year','group','rep'],suffixes=('','_second'),validate='1:1');assert len(tt)==36
@@ -102,12 +98,11 @@ for i,yr in enumerate([2025,2026]):
   dot(a,ti,y,teal,'o',40)
   dot(a,t2,y,'none','D',54,orange)
  a.set_xticks(np.linspace(0,mm,5),[f'{i:g}' for i in np.linspace(0,mm,5)])
-for x0,c0,k0,n0 in [(.205,teal,'o','First run series'),(.51,orange,'D','Current repeat')]:
+for x0,c0,k0,n0 in [(.205,teal,'o','First run series'),(.51,orange,'D','Earlier concurrent run')]:
  f.add_artist(Line2D([x0],[.061],transform=f.transFigure,c=c0,marker=k0,ls='None',mfc=c0 if k0=='o'else'white',ms=5))
  tx(f,x0+.02,.061,n0,9.6,ink)
 tx(f,.954,.061,'Seconds',9.6,muted,ha='right')
-save(f,'7')
-# S3. Equal calendar positions, including missing screens.
+save(f,'G2')
 data=dat('Scope');pairs=dat('ScopePairs').query("Policy=='Reopen' and Against=='Closed'").groupby("Sample")[["Moves","In30","Out30"]].sum()
 f=frame(5.14)
 tx(f,.014,.954,'When does the wider search change the list?',11.8,ink,'bold')

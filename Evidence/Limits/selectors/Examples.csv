@@ -1,0 +1,17 @@
+case,i,r,U,L,W
+no_hull,0,9,9,9,9
+no_hull,1,8,8,7,8
+no_hull,2,7,7,7,7
+no_hull,3,7,7,7,7
+no_hull,4,5,7,4,6
+no_hull,5,5,7,4,5
+no_hull,6,4,4,4,4
+no_hull,7,3,3,3,3
+no_hull,8,2,2,2,2
+no_hull,9,1,1,1,1
+no_hull,10,0,0,0,0
+backward,0,8,8,8,8
+backward,1,8,8,4,7
+backward,2,8,8,4,6
+backward,3,8,8,4,5
+backward,4,4,4,4,4

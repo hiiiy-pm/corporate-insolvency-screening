@@ -1,0 +1,13 @@
+kind,order,total,exclusions
+all,input,1,0
+all,tie,1,0
+all,fine,1,1
+date,input,31,1
+date,tie,31,1
+date,fine,31,31
+cohort,input,16,1
+cohort,tie,16,1
+cohort,fine,16,16
+key,input,184,1
+key,tie,184,1
+key,fine,184,184

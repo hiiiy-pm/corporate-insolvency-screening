@@ -1,0 +1,8 @@
+sample,rule,starts,active,points,prices,total
+original,First,644,408,1734,1017,2751
+original,Left,644,408,1730,996,2726
+original,Hull,644,408,1730,992,2722
+test,First,1344,832,18888,5440,24328
+test,Left,1344,832,18940,5544,24484
+test,Hull,1344,832,18868,5443,24311
+test,Mix,1344,832,18887,5384,24271

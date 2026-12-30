@@ -5,7 +5,6 @@ from matplotlib.collections import Collection
 from matplotlib.patches import Patch
 from matplotlib.text import Text
 import numpy as np
-# Original shades, linework, surface, annotation
 roles=[
  ('142F43 172F43 163147','60789B','98ADCF','354B61'),
  ('00796F 006E69 006B69','339B90','75C1B2','22796F'),

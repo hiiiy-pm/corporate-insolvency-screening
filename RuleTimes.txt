@@ -1,0 +1,72 @@
+Python 3.12.10 Windows AMD64
+Wall time after one warm-up. Order rotates. Each call starts without cached intervals.
+Reply simulation and bounds updates included. No external service or individual list creation.
+Memory measured separately with tracemalloc. Excludes preloaded inputs and interpreter.
+read_original_ms 37.5526
+read_test_ms 91.2508
+fit_once_ms 0.734 selection {'full': 'priority', 'quarter': 'priority', 'ends': 'raw'}
+workload original starts 644 active 408 max_caps 243
+round original 1 priority elapsed_ms 40.7119 points 1734 prices 1017
+round original 1 raw elapsed_ms 41.8287 points 1730 prices 996
+round original 1 hull elapsed_ms 44.8515 points 1730 prices 992
+round original 2 raw elapsed_ms 43.6345 points 1730 prices 996
+round original 2 hull elapsed_ms 45.7866 points 1730 prices 992
+round original 2 priority elapsed_ms 44.0181 points 1734 prices 1017
+round original 3 hull elapsed_ms 44.266 points 1730 prices 992
+round original 3 priority elapsed_ms 42.2578 points 1734 prices 1017
+round original 3 raw elapsed_ms 42.3651 points 1730 prices 996
+round original 4 priority elapsed_ms 42.7639 points 1734 prices 1017
+round original 4 raw elapsed_ms 42.9876 points 1730 prices 996
+round original 4 hull elapsed_ms 45.1841 points 1730 prices 992
+round original 5 raw elapsed_ms 43.1182 points 1730 prices 996
+round original 5 hull elapsed_ms 45.2902 points 1730 prices 992
+round original 5 priority elapsed_ms 43.3342 points 1734 prices 1017
+round original 6 hull elapsed_ms 46.9439 points 1730 prices 992
+round original 6 priority elapsed_ms 42.6457 points 1734 prices 1017
+round original 6 raw elapsed_ms 40.8505 points 1730 prices 996
+round original 7 priority elapsed_ms 41.4109 points 1734 prices 1017
+round original 7 raw elapsed_ms 42.1809 points 1730 prices 996
+round original 7 hull elapsed_ms 46.1873 points 1730 prices 992
+round original 8 raw elapsed_ms 42.237 points 1730 prices 996
+round original 8 hull elapsed_ms 45.2164 points 1730 prices 992
+round original 8 priority elapsed_ms 43.9196 points 1734 prices 1017
+round original 9 hull elapsed_ms 44.2554 points 1730 prices 992
+round original 9 priority elapsed_ms 42.4812 points 1734 prices 1017
+round original 9 raw elapsed_ms 42.1528 points 1730 prices 996
+round original 10 priority elapsed_ms 43.0698 points 1734 prices 1017
+round original 10 raw elapsed_ms 43.3815 points 1730 prices 996
+round original 10 hull elapsed_ms 52.278 points 1730 prices 992
+round original 11 raw elapsed_ms 46.874 points 1730 prices 996
+round original 11 hull elapsed_ms 59.4558 points 1730 prices 992
+round original 11 priority elapsed_ms 54.1634 points 1734 prices 1017
+round original 12 hull elapsed_ms 59.5238 points 1730 prices 992
+round original 12 priority elapsed_ms 52.0264 points 1734 prices 1017
+round original 12 raw elapsed_ms 49.4441 points 1730 prices 996
+summary original priority median_ms 42.91685 min_ms 40.7119 max_ms 54.1634
+summary original raw median_ms 42.67635 min_ms 40.8505 max_ms 49.4441
+summary original hull median_ms 45.538399999999996 min_ms 44.2554 max_ms 59.5238
+memory original priority starts 644 peak_traced_bytes 20752 points 1734 prices 1017
+memory original raw starts 644 peak_traced_bytes 20784 points 1730 prices 996
+memory original hull starts 644 peak_traced_bytes 31824 points 1730 prices 992
+workload test starts 1344 active 832 max_caps 257
+round test 1 mix elapsed_ms 4407.6816 points 18887 prices 5384
+round test 1 hull elapsed_ms 2193.9178 points 18868 prices 5443
+round test 2 hull elapsed_ms 1843.8663 points 18868 prices 5443
+round test 2 mix elapsed_ms 3784.0075 points 18887 prices 5384
+round test 3 mix elapsed_ms 3299.4269 points 18887 prices 5384
+round test 3 hull elapsed_ms 1793.0498 points 18868 prices 5443
+round test 4 hull elapsed_ms 1822.0547 points 18868 prices 5443
+round test 4 mix elapsed_ms 3895.1696 points 18887 prices 5384
+round test 5 mix elapsed_ms 4001.2819 points 18887 prices 5384
+round test 5 hull elapsed_ms 1764.5196 points 18868 prices 5443
+round test 6 hull elapsed_ms 1734.8888 points 18868 prices 5443
+round test 6 mix elapsed_ms 3737.7781 points 18887 prices 5384
+round test 7 mix elapsed_ms 3796.3776 points 18887 prices 5384
+round test 7 hull elapsed_ms 1877.8859 points 18868 prices 5443
+round test 8 hull elapsed_ms 1813.5691 points 18868 prices 5443
+round test 8 mix elapsed_ms 3692.3338 points 18887 prices 5384
+summary test mix median_ms 3790.1925499999998 min_ms 3299.4269 max_ms 4407.6816
+summary test hull median_ms 1817.8119 min_ms 1734.8888 max_ms 2193.9178
+257-cap panel [(('history', '12022', 'ends'), 255), (('history', '12022', 'full'), 255), (('history', '12022', 'quarter'), 255)]
+memory panel257 mix starts 3 peak_traced_bytes 57444 points 251 prices 62
+memory panel257 hull starts 3 peak_traced_bytes 66072 points 251 prices 63

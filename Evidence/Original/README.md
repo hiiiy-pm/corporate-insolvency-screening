@@ -2,13 +2,13 @@
 
 **Yongye Huang and Zhining Wang**
 
-This repository accompanies the manuscript by Huang and Wang. It provides the screening algorithms, grouped data, verification routines and reference results for decisions under separate approval and reassignment limits.
+This directory provides the screening algorithms, grouped data, verification routines and reference results for decisions under separate approval and reassignment limits.
 
 **To inspect the numbers without installing software**, download [the editable results workbook](Results/Reported_Tables.xlsx). It contains Tables 1–6 and S2, S3, S6, S8, S10, S11, S13, S15–S19. The six worksheets group the results by question. Each table identifies the relevant inputs in the [data collection](Data/Research_Data.json). The workbook is a reference output. The code reads the JSON independently.
 
 **To reproduce the comparisons**, start in the directory that contains this README. The public files support verification from grouped evidence. Rebuilding the linked firm and employee histories requires the original sources.
 
-## Reproduce the article tables
+## Reproduce the baseline tables
 
 Use Python 3.10 or later. This command needs only the standard library.
 
@@ -26,14 +26,14 @@ Compare these entries with the reference workbook.
 
 ## Draw all figures or run additional checks
 
-Use a virtual environment if desired. Install the packages once. The programs then run offline. The reference environment used Python 3.12.10 and the versions recorded in [requirements.txt](Code/requirements.txt).
+Use a virtual environment if desired. Install the packages once. The programs then run offline. The reference environment used Python 3.12.10 and the dependencies listed in [requirements.txt](Code/requirements.txt).
 
 ```sh
 python -m pip install -r Code/requirements.txt
 python Code/Reproduce.py --output Reproduced
 ```
 
-This writes both table files and 16 vector PDFs in `Reproduced/Figures`. Use a new or empty output directory on each run. An existing nonempty directory is protected. The renderer uses Arial when available, with Liberation Sans and DejaVu Sans as fallbacks. Other font or library versions can change spacing and PDF metadata.
+This writes both table files and 16 vector PDFs in `Reproduced/Figures`. Use a new or empty output directory on each run. An existing nonempty directory is protected. The renderer uses Arial when available, with Liberation Sans and DejaVu Sans as fallbacks. Fonts and libraries can affect spacing and PDF metadata.
 
 To include the independent integer programs, conditional coverage checks, tie calculations and priority ceilings, run the following command. The extended checks take more time. Their diagnostics appear in the terminal. Keep assertions enabled by running Python without `-O`.
 
@@ -87,18 +87,16 @@ for row in rows(data, "ScopeTotals"):
         print(row["Policy"], row["Moves"], row["Events"], row["Early"])
 ```
 
-The reader checks SHA-256 against the release value in `Screening.py` after normalizing CRLF to LF. Keep the supplied data unchanged. Use separate inputs for new applications.
+The reader checks SHA-256 against the expected value in `Screening.py` after normalizing CRLF to LF. Keep the supplied data unchanged. Use separate inputs for new applications.
 
 ## Scope and source records
 
-The release supports reconstruction from grouped evidence. The reported fitted scores, resampling intervals, original support coefficients and reduced instances enter as inputs. For H, the grade and score counts suffice to reconstruct the frontier. For conditional objectives, verification begins with the reduced certificates. The observed workload comparisons apply to the specified samples and prices.
+The analysis uses grouped evidence. The reported fitted scores, resampling intervals, original support coefficients and reduced instances enter as inputs. For H, the grade and score counts suffice to reconstruct the frontier. For conditional objectives, verification begins with the reduced certificates. The observed workload comparisons apply to the specified samples and prices.
 
 To protect firm and worker identities, the linked histories are excluded. Independent construction of the original cohorts, record linkage, fitting on the original observations and generation of the initial certificates require the source records and the selection rules in the article and Sections S2–S5. For new data, Section S10.1 specifies the training, evaluation and decision fields accepted by `fit_grades`, `graded_screen`, `screen_entry` and `screen_priorities`.
 
 Primary sources include [BODACC notices](https://www.data.gouv.fr/datasets/bodacc), the [historical bulletin files](https://echanges.dila.gouv.fr/OPENDATA/BODACC/FluxHistorique/), [French financial statements](https://www.data.gouv.fr/datasets/donnees-financieres-detaillees-des-entreprises-format-parquet), [US Courts Table F-5A](https://www.uscourts.gov/data-table-numbers/f-5a), and the bank event logs from [2012](https://doi.org/10.4121/uuid:3926db30-f712-4394-aebc-75976070e91f) and [2017](https://doi.org/10.4121/uuid:5f3067df-f10b-45da-b98b-86ae4c7a310b). Consult the article for release dates and the online appendix for eligibility, timing, handoff definitions and secondary applications.
 
-## Citation and version
+## Citation
 
-Huang, Y., & Wang, Z. (2026). *Replication code and data for Exception budgets and reassignment in fixed-capacity corporate insolvency screening* (Version 1.0.0). GitHub. [Repository](https://github.com/hiiiy-pm/corporate-insolvency-screening)
-
-The [citation metadata](CITATION.cff) identify both authors and the package version. When citing a specific analysis, include the commit identifier of the copy used. The manuscript identifies its corresponding revision in the data reference.
+Huang, Y., & Wang, Z. (2026). *Exception budgets and reassignment in fixed-capacity corporate insolvency screening*. [Data and code](https://github.com/hiiiy-pm/corporate-insolvency-screening/tree/main/Evidence/Original).

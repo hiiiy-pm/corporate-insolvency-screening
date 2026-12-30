@@ -1,4 +1,4 @@
-"""Bilateral release models. Run in place. Inputs are only grouped R3 records.
+"""Bilateral release models. Inputs are grouped release records.
 Reconstruct all 2,592 distributions. Save lossless inputs and compact summaries.
 Use --detail <file> for the full scenario table."""
 from pathlib import Path

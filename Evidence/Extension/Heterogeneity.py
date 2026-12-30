@@ -1,4 +1,4 @@
-"""Exact finite-horizon distribution for unequal hold risks. Rebuilds all aggregate R3 tables."""
+"""Exact finite-horizon distribution for unequal hold risks."""
 import numpy as np,pandas as pd, json
 from pathlib import Path
 from functools import lru_cache

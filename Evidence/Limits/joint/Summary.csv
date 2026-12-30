@@ -1,0 +1,12 @@
+pop,seed,runs,active,proof,wrong,forced,prices,optimum,requests,optimal,double,max_ratio
+history,full,184,104,209,0,0,209,209,209,104,0,1
+history,quarter,184,114,209,1126,808,333,1141,1219,53,2,2
+history,ends,184,114,209,2789,2384,405,2789,2803,100,0,24/23
+vintage,full,14,8,12,0,0,12,12,12,8,0,1
+vintage,quarter,14,9,12,70,46,24,70,73,6,0,14/13
+vintage,ends,14,9,12,146,117,29,146,146,9,0,1
+protected,full,16,16,216,0,216,0,216,216,16,0,1
+protected,quarter,16,16,216,179,220,4,224,224,16,0,1
+protected,ends,16,16,216,448,432,16,448,448,16,0,1
+Y,first,1,1,6,1,0,7,7,7,1,0,1
+Y,repaired,1,1,6,0,0,6,6,6,1,0,1

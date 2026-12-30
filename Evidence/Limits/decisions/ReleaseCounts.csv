@@ -1,0 +1,4 @@
+scenario,max_gamma,n,gap0,gap1,gap2
+Joint,1,3680,5,3,1
+Joint,2,5520,7,4,2
+PriorOnly,0,3280,7,1,0

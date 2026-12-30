@@ -1,0 +1,5 @@
+design,windows,positive,free,one_record,two_records,truncated,max_records,two_miss,zero_margin,two_checks,walk_checks,bisect_checks,prune_checks,stream_checks,walk_max,bisect_max,stream_max,min_margin
+inside,93736,455,45508,47899,249,80,3,0,0,48557,48592,48538,48427,48427,3,2,2,35/2
+broad,4052,3513,0,2896,854,302,14,58,0,5208,5497,5095,4693,4693,14,4,14,-9940/73
+transfer,1473,1353,0,1135,172,166,10,31,0,1811,1961,1745,1787,1787,9,4,8,-5560/51
+threshold,1473,1349,0,745,497,231,11,70,0,2201,2455,2045,2132,2132,9,3,9,-1150/9

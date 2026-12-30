@@ -1,0 +1,7 @@
+k,geometric_pence,winner_pence,optimal_pence,phases,improved,exactly_k_winners,winner_only_pence,need_nonwinner
+1,189,189,189,21419,0,0,189,0
+2,92,92,84,21419,1927,4510,92,841
+3,35,35,29,21419,860,12028,35,193
+4,14,14,10,21419,86,4662,10,1
+5,3,0,0,21419,0,219,0,0
+6,0,0,0,21419,0,0,0,0

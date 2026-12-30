@@ -1,0 +1,6 @@
+pop,starts,active,minimum,direct,direct_exact,direct_over_two,direct_worst,priority,priority_exact,priority_over_two,priority_worst,raw,raw_exact,raw_over_two,raw_worst,hull,hull_exact,hull_over_two,hull_worst,back_min,back_hull,back_hull_exact,back_hull_over_two,back_hull_worst,hull_better,hull_worse,back_saves
+history,552,332,1877,2600,150,18,4,1953,263,0,2,1930,282,0,2,1925,287,0,2,1877,1925,287,0,2,5,0,0
+vintage,42,26,115,150,15,0,5/3,117,24,0,9/8,115,26,0,1,116,25,0,14/13,115,116,25,0,14/13,0,1,0
+protected,48,48,668,674,42,0,9/8,668,48,0,1,668,48,0,1,668,48,0,1,665,668,45,0,15/14,0,0,3
+Y,2,2,13,13,2,0,1,13,2,0,1,13,2,0,1,13,2,0,1,13,13,2,0,1,0,0,0
+all,644,408,2673,3437,209,18,4,2751,337,0,2,2726,358,0,2,2722,362,0,2,2670,2722,359,0,2,5,1,3

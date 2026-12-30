@@ -1,0 +1,8 @@
+key,date,cohort,delta_extra,delta_moves,delta_revisions,delta_pence,delta_input,delta_tie,delta_fine
+FA2013,2013-04-10,Repeat,-1,-2,-1,-680,0,0,0
+A2015,2015-04-10,Archive,-1,-2,-1,-680,0,0,0
+A2018,2018-04-10,Archive,-1,5,6,650,0,0,0
+A2019,2019-04-10,Archive,-2,10,12,1300,1,1,0
+2022,2022-04-10,Known,-2,29,31,4910,0,0,0
+LA2022,2022-04-10,Late,-1,2,3,80,0,0,0
+RA2026,2026-04-10,Recent,0,-1,-1,-190,0,0,0

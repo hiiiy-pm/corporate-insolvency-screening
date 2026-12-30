@@ -1,0 +1,8 @@
+horizon,profiles,edges,failed_rounding_edges,strict_bound_edges,profiles_with_collinear_ties
+0,1,0,0,0,0
+1,5,5,0,0,0
+2,25,40,6,3,5
+3,125,249,62,32,33
+4,625,1429,459,222,187
+5,3125,7849,2921,1409,973
+6,15625,42282,17358,8646,5215

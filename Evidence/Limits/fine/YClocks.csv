@@ -1,0 +1,4 @@
+method,total_calls,visits,initial_hit,first_hit_ns,proof_ns,first_hit_p90_ns,proof_p90_ns
+seeds_first,1053,1030,51,505500,505500,858900,858900
+bounds_first,255,253,51,567500,567500,761800,761800
+stop3,273,250,51,504600,504600,850200,850200

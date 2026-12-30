@@ -1,4 +1,4 @@
-"""Trace-driven implementation experiment for the revised manuscript.
+"""Trace-driven implementation experiment.
 
 Use Python 3.10+, numpy and matplotlib. From any directory run
     python Replay.py [path/to/Research_Data.json]
@@ -141,7 +141,6 @@ save('Calendar',[dict(year=y,month=m,screens=sum(stamp(k)==(y,m) for k in scope)
     for i,(y,m) in enumerate(dates)])
 print('Max MC discrepancies',max(abs(r['mean_exact']-r['mean_mc']) for r in mc),max(abs(r['loss_exact']-r['loss_mc']) for r in mc))
 print('MCSE max',max(r['mcse'] for r in mc),max(r['loss_mcse'] for r in mc))
-# Check the conditional sensitivity certificate for Second.
 pvals=[r for r in rows('Precedence') if r['Sample']=='Second' and r['Early']==1]
 assert len(pvals)==12 and sum(r['Blocked'] for r in pvals)==11
 assert min(r['Gap'] for r in pvals if r['Blocked'])==1204
@@ -162,8 +161,8 @@ save('Sensitivity',gap_rows)
 print('Bounds',gap_rows)
 
 
-# A clean cross-policy capacity-only sensitivity study. With zero delay the
-# published early counts suffice even when the fallback is changed to Floor.
+# With zero delay, the published early counts suffice even when
+# the fallback is changed to Floor.
 capacity=[]
 for fallback in (M,'Floor'):
     for slack in (0,.25,1):
@@ -183,7 +182,7 @@ for fallback in (M,'Floor'):
 save('Capacity_only',capacity)
 for r in capacity:
     if r['policy'] in (A,B,'Notice','Greedy') and r['slack']==0:print('Backup',r)
-# Explicit positive-gap replacement for the online tie example.
+
 def fixture():
     import itertools
     from math import log

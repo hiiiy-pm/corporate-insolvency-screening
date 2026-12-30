@@ -55,7 +55,7 @@ def compare(row):
  baseline,b0=second(c);new,b1=second(alt)
  ar=np.where(c,ab.High,ab.Low)-row.Rate*moving
  assert ar[baseline].sum()==ar[r].sum() and moving[baseline].sum()==moving[r].sum()
- # Use the new baseline for the paired sensitivity, and record any difference from the archive.
+ # Pair each sensitivity run with the recomputed baseline.
  ev=next(R(i)/'data'/f'event_{k}.parquet' for i in (85,86,87) if (R(i)/'data'/f'event_{k}.parquet').exists())
  hit=pd.read_parquet(ev,columns=['sid','lead']).set_index('sid').reindex(f.sid).lead
  assert hit.notna().all()

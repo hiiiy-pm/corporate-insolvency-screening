@@ -1,0 +1,17 @@
+﻿sample,checks,attempts,extra,optimum,premium,affected
+Main,0,0,469,461,8,6
+Matched,0,0,478,465,13,9
+AtEqualTime,0,0,583,561,22,13
+New14,0,0,25,25,0,0
+Main,1,94,463,461,2,2
+Matched,1,94,469,465,4,3
+AtEqualTime,1,87,570,561,9,6
+New14,1,6,25,25,0,0
+Main,2,100,461,461,0,0
+Matched,2,103,466,465,1,1
+AtEqualTime,2,100,564,561,3,2
+New14,2,6,25,25,0,0
+Main,5,102,461,461,0,0
+Matched,5,107,465,465,0,0
+AtEqualTime,5,109,561,561,0,0
+New14,5,6,25,25,0,0
