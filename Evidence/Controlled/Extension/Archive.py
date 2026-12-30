@@ -5,7 +5,7 @@ from batch import w
 g=Path(__file__).resolve().parents[2]/'Extension'
 import os
 root=Path(os.environ['HISTORY'])
-sub=Path(os.environ['R2_LOCKS']);u=g.parent/'Update'
+sub=Path(os.environ.get('MONTHLY_PANELS', w/'panels_month'));u=g.parent/'Update'
 def folder(i):return next(root.glob(str(i)+'_*'))/'data'
 def path(prefix,k):return next(folder(i)/(prefix+'_'+k+'.parquet')for i in range(85 if prefix=="event"else 83,88)if(folder(i)/(prefix+'_'+k+'.parquet')).exists())
 book=json.loads((g.parent/'Original/Data/Research_Data.json').read_bytes())['datasets']

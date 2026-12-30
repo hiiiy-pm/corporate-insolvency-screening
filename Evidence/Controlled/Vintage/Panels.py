@@ -13,8 +13,8 @@ def build():
  db.execute("""create temp table births as with bb as (select sid,min(pub) filter(where kind in ('creation','vente','immatriculation')) born,min(pub) filter(where kind='creation') firstcreate,min(pub) filter(where kind='exit') gone from reg group by 1) select sid,born,if(firstcreate=born,'C','T') series,gone,bar from bb left join barred using(sid) where year(born)>=2015""")
  sect=', '.join(f'max((act>>{i})&1) as sector{i}'for i in range(17));amend=', '.join(f'max((change>>{i})&1) as amend{i}'for i in range(8))
  old=[str(p)for i in range(83,88)for p in folder(i).glob('inputs_*.parquet')];assert len(old)==184
- train=[str(p)for i in range(82,88) for p in folder(i).glob('train*.parquet')]+[str(p) for p in (w/'r3/work/panels_month').glob('T*.parquet')]
- prior=[str(p)for p in (w/'r3/field/panels_month').glob('XA*.parquet')]
+ train=[str(p)for i in range(82,88) for p in folder(i).glob('train*.parquet')]+[str(p) for p in (w/'panels_month').glob('T*.parquet')]
+ prior=[str(p)for p in (w/'Extension/panels_month').glob('XA*.parquet')]
  assert len(prior)==6
  for name,s in [('historic',old),('learning',train),('april',prior)]:
   db.execute(f'create temp table {name} as select distinct sid::bigint sid,1 as {name} from read_parquet(?,union_by_name=true)',[s])

@@ -113,7 +113,7 @@ The fourteen checks for S57–S69 run independently of the 99 driver stages and 
 * S53. CheckGeometry.py rebuilds the clipped hulls, verifies the Pell examples and certifies filtered choices without importing a portfolio solver. CheckGrid.py recomputes all 6,006 penny bounds from reverse hulls. The price filter uses the continuous range even in the comparison on the integer grid.
 * S54. CheckCeilings.py tests two separate samples of windows. CheckFifth.py verifies the additional pair suggested by the data and the post hoc construction grid. CheckStrip.py compares the endpoint reduction to the released answers and enumerates all paid singles and pairs on the 250 designed intervals. Run python CheckStrip.py > StripResults.txt to keep the scaling output. The 19-pair limit applies only within one rounded edge, with two places, the stated rates and the original supplemented menu.
 * S55. CheckPortable.py recomputes procurement costs, including partial proof reuse and the narrower range of evidence prices. Charge units are point replies. Neither the slopes used by the reviewer nor the fees are observed procurement terms.
-* S56 gives the structural arguments for Theorems 1, 2 and 4, Lemma 1 and Propositions 1 and 7. It also gives the proofs of Theorems 10–13.
+* S56 expands the calculations for Theorems 1, 2, 4 and 10–13, Lemma 1 and Propositions 1 and 7. The proofs are in the article.
 
 ## Reserve and pricing comparisons
 

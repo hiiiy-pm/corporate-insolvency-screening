@@ -7,7 +7,7 @@ w,archive,here=map(Path,sys.argv[1:])
 here.mkdir(exist_ok=True,parents=True)
 pkg=src
 bank={};suff=collections.defaultdict(list);delta=collections.Counter();order=[]
-v=w/'r4/field/panels_month'
+v=w/'Vintage/panels_month'
 man=pd.read_csv(pkg/'Controlled/ArchiveIndex.csv')
 idx=pd.read_csv(w/'Index.csv'); idx=idx.loc[idx.kind=='court']
 files=[(w/f).resolve() for f in idx.file]
@@ -31,8 +31,8 @@ df['jd']=pd.to_datetime(df.jd);df['pub']=pd.to_datetime(df.pub)
 april_ids=pd.Index(np.concatenate([pd.read_parquet(v/f'P{k}.parquet',columns=[]).index.to_numpy() for k in hist.loc[hist['pop']=='vintage'].index]))
 assert april_ids.is_unique and len(april_ids)==92951
 # Check firm overlap separately from forward-time separation.
-training=list(p for i in range(82,88) for p in data(i).glob('train*.parquet'))+list((w/'r3/work/panels_month').glob('T*.parquet'))+list(v.glob('T*.parquet'))
-for src in [list(inputs.values()),training,list((w/'r3/field/panels_month').glob('XA*.parquet'))]:
+training=list(p for i in range(82,88) for p in data(i).glob('train*.parquet'))+list((w/'panels_month').glob('T*.parquet'))+list(v.glob('T*.parquet'))
+for src in [list(inputs.values()),training,list((w/'Extension/panels_month').glob('XA*.parquet'))]:
     x=pd.DataFrame({'sid':april_ids}); overlap=con.execute('select count(*) from x semi join read_parquet(?,union_by_name=true) t on x.sid=t.sid',[[str(q) for q in src]]).fetchone()[0]
     assert overlap==0
     print('April overlaps in files, count',len(src),overlap)

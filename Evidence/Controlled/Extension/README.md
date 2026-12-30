@@ -1,12 +1,10 @@
-# Controlled input programs for the two later dates
+# Screening on 26 April and 12 October 2026
 
-These programs document the row-level stage of the analysis. Run the public checks from the top-level README without this stage. To reproduce individual decisions the researcher needs the private panels, releases and earlier masks described in Controlled/README.md. No such records are included in this repository.
+Run these programs from Evidence/Controlled/Extension in a private copy of the full Evidence directory. Complete the [monthly screening steps](../README.md) first. Add the absolute paths of Evidence/Controlled and Evidence/Original/Code to PYTHONPATH. Keep the scripts in their supplied directories so they can find the input panels and write grouped results to Evidence/Extension.
 
-Use an isolated project directory with a working copy of Evidence and a sibling field directory. Copy the programs in this folder and Design.md into field. Put the prepared working directory for the earlier controlled layer on PYTHONPATH. It must provide batch, Screening, Prepare, Workflow, the indexed data sources, the dated 2026 registry and court updates, the April and October training panels and the earlier decision files. The variable w in batch.py points to the directory containing that script. Set HISTORY to the historical panel root for Archive.py. Set R2_LOCKS to the sealed monthly panel directory for Archive.py, Link.py and ScoreGrid.py. Supply the two original BPI releases in the locations used by External.py.
+Use the six April and October training cohorts and the October benchmark records under Evidence/Controlled. Set HISTORY to the historical panel root described in [Inputs.md](../../../Inputs.md). Archive.py, Link.py and ScoreGrid.py read the 18 sealed monthly panels in Evidence/Controlled/panels_month by default. Set MONTHLY_PANELS to their absolute location if stored elsewhere.
 
-1. Use Panels.py, followed by Decide.py from field, before any linkage. The latter writes a local record of digests. The October Frequent singleton has no ranking choice.
-2. Run Link.py with the frozen inputs. It checks cohorts, reads first rulings and checks their dates through a separate query before writing aggregate results. For the sensitivity grid use Flex.py and ScoreGrid.py after the primary test.
-3. Archive.py tabulates the historical masks and required lead times. External.py reads the opening dates and the external workflow schedules. The files it exports contain group counts only.
-4. Copy recurrent.py to the project directory beside Evidence and field, then run it with the original benchmark panels and first-run records accessible through batch.py. The output reruns/Checks.csv supplies Pipeline.csv. The repeated Scaling.csv supplies ScaleRepeat.csv.
-
-All processing of case-level material belongs in private working storage. A fresh run produces its own timestamps, file digests and timings. The public Lock.json records the original run.
+1. Run Panels.py and then Decide.py before linking outcomes. The scripts save the intake panels, assignments and SealMonth.json in the local panels_month directory. The October Frequent singleton has no ranking choice.
+2. Run Link.py to verify the files, link the first rulings and check their dates independently. It writes the local run's Lock.json to the working Evidence/Extension directory. Keep the archived record separate. For the sensitivity grid, run Flex.py and then ScoreGrid.py.
+3. Run Archive.py to tabulate the historical masks and lead times. It checks the monthly files against Evidence/Update/SealMonth.json. External.py reads the opening dates and the workflow logs from Evidence/Controlled/bpi12.xes.gz and Evidence/Controlled/bpi17.xes.gz.
+4. Run recurrent.py here with the benchmark panels and original run records accessible through batch.py. The outputs reruns/Checks.csv and scaleagain/Validation/Scaling.csv supply Pipeline.csv and ScaleRepeat.csv, respectively.

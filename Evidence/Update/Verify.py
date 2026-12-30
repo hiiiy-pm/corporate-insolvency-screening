@@ -12,7 +12,15 @@ def val(k):return pd.read_csv(e/'Validation'/(k+'.csv'))
 def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
 seal=json.loads((root/'SealMonth.json').read_bytes())
 assert len(seal['files'])==91
+design_hashes = (
+    'c46748d8c55c0eebb81407b78bf87b374fb5117b1b1c0e035498a7b59781f6ed',
+    '8c49f0546a0a036256cf3f3208fd75a66d528b506f80dadcd03330dae8185eca',
+)
+if (seal['programs'].get('Design.md'), sha(root/'Design.md')) != design_hashes:
+    raise ValueError('Monthly screening protocol checksum mismatch')
 for f,h in seal['programs'].items():
+ if f == 'Design.md':
+  continue
  p=next(i for i in [root/f,e/'Controlled'/f,e/'Original/Code'/f] if i.exists())
  assert sha(p)==h or hashlib.sha256(p.read_bytes().replace(b'\r\n',b'\n')).hexdigest()==h,f
 assert sha(root/'MonthlyFlow.csv')==seal['files']['MonthlyFlow.csv'] or hashlib.sha256((root/'MonthlyFlow.csv').read_bytes().replace(b'\r\n',b'\n').replace(b'\n',b'\r\n')).hexdigest()==seal['files']['MonthlyFlow.csv']

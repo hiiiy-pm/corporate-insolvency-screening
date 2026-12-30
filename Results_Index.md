@@ -158,7 +158,7 @@ Paths start at Evidence/Limits for CSV files and at the package root for timing 
 | Table S115 | equalwork/Identity, Summary and EqualTimes.txt | Check both interval implementations on the same starts. Timing and memory runs are separate. |
 | Figure S31, Table S116 | reserve/Counts, Summary, Examples, ByScreen | One strict lower chain per interval, coverage by existing supplemented assignments and exposure of all additional vertices. |
 
-## S43–S47 and proofs of Theorems 12 and 13
+## S43–S47 and numerical checks for Theorems 12 and 13
 
 Files in the second column start under Evidence/Limits. Checks are run from the replication root.
 

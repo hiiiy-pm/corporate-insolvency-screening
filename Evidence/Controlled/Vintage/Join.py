@@ -22,7 +22,7 @@ other=pd.concat([d.execute("select sid::bigint sid,judge::date j from read_parqu
 alt=other.groupby('sid').j.min();base=jud.set_index('sid').j
 assert np.array_equal(base.sort_index().to_numpy('datetime64[D]'),alt.sort_index().to_numpy('datetime64[D]')) and base.index.sort_values().equals(alt.index.sort_values())
 def members(files):return set().union(*(set(pd.read_parquet(p,columns=[]).index)for p in files))
-late=[members(fs)for fs in [w.glob('run2026_*_1.parquet'),(w/'r3/work/panels_month').glob('P*.parquet'),(w/'r3/field/panels_month').glob('PO*.parquet')]]
+late=[members(fs)for fs in [w.glob('run2026_*_1.parquet'),(w/'panels_month').glob('P*.parquet'),(w/'Extension/panels_month').glob('PO*.parquet')]]
 allids=set();study=[];row=[];paired=[];old_data=[]
 def both(key,df,day,isfit=False):
  A=df[cols].to_numpy(dtype=np.int32);k=A[:,0].sum()

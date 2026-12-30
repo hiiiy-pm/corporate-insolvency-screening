@@ -1,4 +1,4 @@
-# Protocol for the revision
+# Monthly screening protocol for August–October 2026
 
 This is a retrospective analysis of a public registry. The October extension and the earlier aggregate results are known. No independent preregistration or prospective field test is claimed. The monthly labels must remain outside model fitting and list generation. Keep all analysis on an annual or monthly release cutoff, not file modification times.
 
