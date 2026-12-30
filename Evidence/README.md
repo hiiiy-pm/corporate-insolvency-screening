@@ -19,7 +19,7 @@ For S38 run Limits/Neighborhood.py, Limits/TransferProof.py and Limits/Tariff.py
 
 The four S37 calculations are Limits/Choices.py, Inherited.py, Joint.py and Charges.py. They compare the operating alternatives, audit the inherited records and compute optimal information costs. Run the root driver to generate dependencies in order. Run CheckLimits.py from the package root for independent checks. See Limits/README.md for assumptions and units.
 
-Use Limits/README.md for the current Table 3, cost and release experiments, the constructed instances and replays on population Y. The earlier timing experiment in Release keeps its own stopping rules and clocks. Render.py builds all 59 figures after both series.
+Use Limits/README.md for Table 3, cost and release experiments, the constructed instances and replays on population Y. The timing experiment in Release uses separate stopping rules and clocks. Render.py builds all 59 figures after both series.
 
 ## Release, revision capacity and paired timing
 
@@ -129,7 +129,7 @@ Choose a new output directory for each OriginalChecks run. OriginalChecks uses t
 
 | Research question | Evidence and reproduction |
 | --- | --- |
-| Historical policy performance | Original/Data/Research_Data.json, Policy_totals.csv and Calendar.csv cover 184 screens on 31 dates. The current tables are indexed in Results_Index.md one level above this directory. |
+| Historical policy performance | Original/Data/Research_Data.json, Policy_totals.csv and Calendar.csv cover 184 screens on 31 dates. Results_Index.md in the package root lists the tables. |
 | Disruption scenarios | Replay.py constructs Scenarios.csv, Probability_mass.csv, Delay_response.csv, Capacity_only.csv and Monte_Carlo.csv. The 108 settings have three contrasts per setting. Eighteen checks use 100,000 paths each. |
 | Exclusion and perturbation | See proof/README.md. The verifier independently checks the lower and upper certificates for 14 radii. Feasible_example.csv is the corrected 30-firm example. Sensitivity.csv contains conservative bounds. |
 | Delayed publication | Validation/VisibilityCounts.csv contains grouped first rulings by date, lead and publication delay. VisibilityScores.csv reports three models. Relink.csv covers the 126 historical amendment screens. Mature.csv covers the last 24. |

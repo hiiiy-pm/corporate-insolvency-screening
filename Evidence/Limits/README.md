@@ -80,7 +80,7 @@ python Limits/Precision.py
 python Limits/Access.py
 ~~~
 
-The first four commands regenerate the dyadic, fibonacci, precision and access folders. After all stages Pair.py draws Figures 5–8 and S19–S38. The full driver also rebuilds all earlier figures. Running the five additional checks in the top-level README is independent of running the main driver.
+The first four commands regenerate the dyadic, fibonacci, precision and access folders. After all stages Pair.py draws Figures 5–8 and S19–S38. The full driver generates all 59 figures. Running the five additional checks in the top-level README is independent of running the main driver.
 
 * S43 and Figure S32 use the dyadic loss paths and exact decision trees. Read Summary for all sizes, Instances for compressed parameters, Policies for optimal leaves and Replies for example disclosures. Blank depth fields indicate a size outside the exact tree study.
 * S44 and Figure S33 use Scales and Vertices for the first optimal budget, Tolerance for the minimum number of newly prepared assignments within a stated loss. Grid step zero denotes a continuum. Vertex price bounds run from the included lower end to the excluded upper end, with the final grid endpoint included on the first vertex. Scales.earliest is a count and additions lists the indices.

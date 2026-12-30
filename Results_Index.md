@@ -1,6 +1,6 @@
 # Figures, tables and source records
 
-All paths start at Evidence. Original dataset names refer to keys in Original/Data/Research_Data.json. The current figures are rendered by Render.py. Unless stated otherwise, the release files are in Bilateral.
+All paths start at Evidence. Original dataset names refer to keys in Original/Data/Research_Data.json. Render.py generates all 59 figures. Unless stated otherwise, the release files are in Bilateral.
 
 | Article item | Principal inputs | Reproduction |
 | --- | --- | --- |
@@ -51,7 +51,7 @@ All paths start at Evidence. Original dataset names refer to keys in Original/Da
 | F.1, F.2 | ChangedCases, OrderLimits, Freedom, CommonPrice | Extension/Views.py and proof/verify.py |
 | G.1, G.2 | Validation/VisibilityScores, Extension/CourtTest, Validation/Benchmarks, Extension/Pipeline | Extension/Views.py |
 
-## New computations
+## Staffing, paired outcomes and workflow timing
 
 The shared-staff check uses 3,864 combinations of screen, budget and processing time. ChannelSummary reports 21 combinations. ChannelExample gives the revision threshold for one screen. In the 90% separate-staff scenario, the original 32,564 exceptions are charged under both plans. Total exception use therefore changes from 37,417 to 33,025. Only additional exceptions fall by 90.5%.
 
@@ -158,7 +158,7 @@ Paths start at Evidence/Limits for CSV files and at the package root for timing 
 | Table S115 | equalwork/Identity, Summary and EqualTimes.txt | Check both interval implementations on the same starts. Timing and memory runs are separate. |
 | Figure S31, Table S116 | reserve/Counts, Summary, Examples, ByScreen | One strict lower chain per interval, coverage by existing supplemented assignments and exposure of all additional vertices. |
 
-## S43–S47 and the current proofs
+## S43–S47 and proofs of Theorems 12 and 13
 
 Files in the second column start under Evidence/Limits. Checks are run from the replication root.
 
